@@ -97,7 +97,7 @@ hooks:
 extra:
   # Oldest year shown in the main blog feed. Older years remain in Archive.
   # This can be set ahead of the calendar year; it also rolls over automatically.
-  blog_feed_year: 2027
+  blog_feed_year: 2026
 
 
 
