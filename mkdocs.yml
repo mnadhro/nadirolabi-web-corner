@@ -4,7 +4,8 @@ site_description: Just a personal webpage for me (Muhammed Nadir olabi)
 
 nav:
   - mno|home: index.md
-  - 6Things Blog: 6Things_Blog/index.md
+  - 6Things Blog:
+      - 6Things_Blog/index.md
   - OpenSees Things: OpenSees_Things/index.md
   - Linux Things: Linux_Things/index.md
   - STEM Things: STEM_Things/index.md
@@ -38,7 +39,7 @@ theme:
     - content.code.copy
     - navigation.indexes
     # - navigation.path
-    - navigation.prune
+    # - navigation.prune
     # - header.autohide
     # - navigation.instant
     # - navigation.sections
@@ -71,7 +72,12 @@ plugins:
   - blog:
       blog_dir: 6Things_Blog
       blog_toc: true
-      archive: false
+      archive: true
+      archive_date_format: yyyy
+      archive_url_date_format: yyyy
+      archive_url_format: "archive/{date}"
+      archive_pagination: false
+      archive_toc: false
       post_date_format: full
       post_excerpt: required
       # post_excerpt_separator: <div dir="rtl" markdown="1">
